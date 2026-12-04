@@ -14,8 +14,7 @@ adder_n4_owm_by_meas_FALSE_gate;adder_n4_owm_by_gates;SQbricks;2025;lifting;Para
 barenco_tof_3_owm_by_meas_FALSE_angle;barenco_tof_3_owm_by_gates;SQbricks;2025;lifting;Sequence;0;1;227;0;0;0;679;SubCircuitInconclusive
 barenco_tof_3_owm_by_meas_FALSE_angle;barenco_tof_3_owm_by_gates;SQbricks;2025;lifting;Parallel;0;1;227;0;0;0;679;SubCircuitInconclusive
 
-gf2^4_mult_owm_by_meas_FALSE_indice;gf2^4_mult_owm_by_gates;SQbricks;2025;lifting;Sequence;0;0;909;0;0;0;2635;OutOfMemory
-gf2^4_mult_owm_by_meas_FALSE_indice;gf2^4_mult_owm_by_gates;SQbricks;2025;lifting;Parallel;0;0;909;0;0;0;2635;OutOfMemory
+gf2^4_mult_owm_by_meas_FALSE_indice;gf2^4_mult_owm_by_gates;SQbricks;2025;lifting;Conversion;;;;;;;;ErrConv
 
 grover_5_owm_by_meas_FALSE_gate;grover_5_owm_by_gates;SQbricks;2025;lifting;Sequence;0;0;2782;0;0;0;8356;OutOfMemory
 grover_5_owm_by_meas_FALSE_gate;grover_5_owm_by_gates;SQbricks;2025;lifting;Parallel;0;0;2782;0;0;0;8356;OutOfMemory
